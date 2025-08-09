@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/theme-wurld/static/css/main.6e236b14.css",
+    "main.js": "/theme-wurld/static/js/main.881ffc62.js",
+    "index.html": "/theme-wurld/index.html",
+    "main.6e236b14.css.map": "/theme-wurld/static/css/main.6e236b14.css.map",
+    "main.881ffc62.js.map": "/theme-wurld/static/js/main.881ffc62.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6e236b14.css",
+    "static/js/main.881ffc62.js"
+  ]
+}
